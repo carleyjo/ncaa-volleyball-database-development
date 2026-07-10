@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="FinalERD" id="196791D7-093A-49BD-7CD9-878D3CA5243F" version="3.5">
+<createdBy>carle</createdBy>
+<createdTime>2025-12-06 03:02:49 UTC</createdTime>
+<ownerDesignName>FinalERD</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>196791D7-093A-49BD-7CD9-878D3CA5243F</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="2C341969-79C3-CBD4-EB18-BC677ED0AECE">
+<designStoragePath>C:\FinalProject</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>
